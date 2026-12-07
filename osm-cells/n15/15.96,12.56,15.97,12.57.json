@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":15.96,"west":12.56,"north":15.97,"east":12.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/312528193",15.96723,12.56119,"CNPC Refinery","landuse/industrial"],["node/4761163223",15.96902,12.56127,"","amenity/charging_station"]]}
