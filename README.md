@@ -79,7 +79,135 @@ The cities and towns this repository names — **52 cities**, **138 towns** and 
 | Aroungouza | town | 14.0289 | 8.9463 |
 | Arrigui | town | 19.0789 | 12.9216 |
 | Awaché | town | 13.9545 | 8.2295 |
-
-The other 130 towns are in the same files, in name order within their part.
+| Azérori | town | 14.1353 | 5.9052 |
+| Baboussay | town | 13.3946 | 2.6252 |
+| Badaguichiri | town | 14.5204 | 5.3698 |
+| Bagaroua | town | 14.6395 | 4.3475 |
+| Bakin Birji | town | 14.2571 | 8.7952 |
+| Balissa | town | 14.0381 | 4.3201 |
+| Bangario Zou | town | 13.3552 | 2.9718 |
+| Bangui | town | 13.6795 | 6.1940 |
+| Baochi | town | 13.4965 | 9.6009 |
+| Bazaga | town | 13.7962 | 5.0867 |
+| Birni-Lafia | town | 11.9786 | 3.2206 |
+| Bogo-Bogo | town | 12.1035 | 3.1059 |
+| Bosso | town | 13.7001 | 13.3112 |
+| Boubouté | town | 14.1296 | 9.8196 |
+| Boula Brin | town | 14.4258 | 13.4171 |
+| Boultoum | town | 14.6025 | 10.2951 |
+| Boureïmi | town | 13.1597 | 3.7290 |
+| Boutti | town | 13.9869 | 11.3350 |
+| Chirfa | town | 20.9562 | 12.3393 |
+| Dan Issa | town | 13.2038 | 7.2593 |
+| Dan Kassari | town | 13.7214 | 4.3841 |
+| Dan Koulou | town | 14.4627 | 7.2265 |
+| Dan Maïro | town | 13.8886 | 7.3166 |
+| Dantiandou | town | 13.4117 | 2.7578 |
+| Dao Timmi | town | 20.5597 | 13.5395 |
+| Dargol | town | 13.9173 | 1.2424 |
+| Daré Salam | town | 14.5606 | 5.4918 |
+| Dioundiou | town | 12.6194 | 3.5443 |
+| Dirkou | town | 19.0025 | 12.8937 |
+| Dogo | town | 13.4983 | 9.0155 |
+| Doguéraoua | town | 13.9678 | 5.5918 |
+| Douméga | town | 12.9722 | 3.9787 |
+| Doungourou | town | 14.3076 | 0.7532 |
+| Droum Malori | town | 13.5682 | 8.8912 |
+| Fachi | town | 18.1076 | 11.5847 |
+| Falmey | town | 12.5945 | 2.8527 |
+| Fonéko | town | 14.2057 | 0.7423 |
+| Galmi | town | 13.9656 | 5.6754 |
+| Gamdou | town | 13.3593 | 9.9881 |
+| Gangara | town | 14.6135 | 8.5039 |
+| Garaou | town | 16.2817 | 5.7553 |
+| Gayi | town | 13.4854 | 9.3563 |
+| Gazabalé | town | 13.5990 | 10.0880 |
+| Gazaoua | town | 13.5272 | 7.9126 |
+| Goubey | town | 13.6989 | 4.1916 |
+| Gouchi | town | 13.5100 | 9.5529 |
+| Goula | town | 14.6580 | 7.2331 |
+| Guidan Ango | town | 14.4421 | 7.8083 |
+| Guidan Ider | town | 14.0131 | 5.3191 |
+| Guidan Méyda | town | 14.3334 | 7.8586 |
+| Guidan Wari | town | 14.1380 | 7.2315 |
+| Guidiguir | town | 13.6720 | 9.8308 |
+| Guidimouni | town | 13.6947 | 9.5129 |
+| Guéchémé | town | 12.9101 | 3.8739 |
+| Iferouâne | town | 19.0679 | 8.4203 |
+| Ingall | town | 16.7862 | 6.9323 |
+| Kabléwa | town | 13.9768 | 12.9786 |
+| Kalfou Dabagui | town | 14.8583 | 5.5143 |
+| Kangon Toulou | town | 13.4463 | 7.0881 |
+| Kantché | town | 13.5395 | 8.4628 |
+| Kaoura | town | 14.4524 | 5.6614 |
+| Kaoutchi Kaba | town | 14.1049 | 8.4311 |
+| Kargéri | town | 13.4420 | 10.4257 |
+| Karimama | town | 12.0684 | 3.1844 |
+| Karma | town | 13.6718 | 1.8120 |
+| Kellé | town | 14.2819 | 10.1157 |
+| Kobadié | town | 13.2175 | 1.8626 |
+| Koleram | town | 13.7149 | 9.0885 |
+| Komabangou | town | 14.0904 | 1.0632 |
+| Kompa | town | 12.2060 | 3.0348 |
+| Kornaka | town | 14.1004 | 6.9017 |
+| Koré Maïroua | town | 13.3001 | 3.9086 |
+| Kougouptché | town | 14.3697 | 6.0009 |
+| Koukakamé | town | 14.7495 | 4.3671 |
+| Koulou | town | 12.2204 | 3.0654 |
+| Koundoumawa | town | 13.6700 | 8.3620 |
+| Liboré | town | 13.4041 | 2.1921 |
+| Lido | town | 12.8938 | 3.7254 |
+| Madama | town | 21.9470 | 13.6469 |
+| Magaria | town | 13.9919 | 8.2374 |
+| Magaria Makéra Bakalé | town | 14.0253 | 5.7881 |
+| Malamawa Kaka | town | 13.8233 | 7.4573 |
+| Malawa | town | 13.0331 | 9.6130 |
+| Malbaza | town | 13.9603 | 5.5071 |
+| Mangaizé | town | 14.6832 | 1.9539 |
+| Matankari | town | 13.1250 | 8.5911 |
+| Matankari | town | 13.7666 | 4.0086 |
+| Mirriah | town | 13.7114 | 9.1577 |
+| Nakoni | town | 14.1098 | 5.9135 |
+| Nassarawa | town | 14.0797 | 5.8146 |
+| Nogo | town | 13.1522 | 9.5737 |
+| Sabon Birni | town | 11.8851 | 3.5960 |
+| Sabon Guida | town | 13.9339 | 5.9032 |
+| Sabon Kafi | town | 14.6399 | 8.7454 |
+| Sabon Machi | town | 13.8762 | 6.9797 |
+| Safo | town | 13.4083 | 7.1215 |
+| Safo Nasserawa | town | 13.4240 | 7.1002 |
+| Samia | town | 14.7077 | 8.2357 |
+| Sanam | town | 14.8338 | 3.9181 |
+| Sansané Haoussa | town | 13.8458 | 1.6080 |
+| Sassoumbouroum | town | 13.1173 | 8.4886 |
+| Serkin Haoussa | town | 13.8427 | 7.5894 |
+| Simiri | town | 14.1403 | 2.1334 |
+| Soli | town | 14.7165 | 7.5195 |
+| Séguédine | town | 20.1962 | 12.9666 |
+| Tagiris | town | 14.5357 | 7.6228 |
+| Takanamat | town | 15.1374 | 4.7773 |
+| Takiéta | town | 13.6807 | 8.5315 |
+| Tassara | town | 16.8089 | 5.6482 |
+| Tchadoua | town | 13.5468 | 7.4492 |
+| Tchakyé | town | 14.1528 | 7.6079 |
+| Tchirozérine | town | 17.2661 | 7.8328 |
+| Tchito | town | 13.8065 | 4.1929 |
+| Tegueye | town | 14.6522 | 0.5354 |
+| Tessaoua | town | 13.7553 | 7.9898 |
+| Tibiri | town | 13.1112 | 4.0002 |
+| Tibiri | town | 13.5641 | 7.0489 |
+| Tillia | town | 16.1379 | 4.7922 |
+| Tirmini | town | 13.7715 | 8.7971 |
+| Toulou | town | 14.1709 | 5.1996 |
+| Tsaounaoua | town | 13.4063 | 7.1234 |
+| Tsernaoua | town | 13.8905 | 5.3453 |
+| Wacha | town | 13.3653 | 9.2958 |
+| Wakou | town | 15.1224 | 5.2462 |
+| Wanzerbe | town | 14.7422 | 0.3626 |
+| Yagagi | town | 14.3570 | 8.3942 |
+| Yatakala | town | 14.7913 | 0.3766 |
+| Yéni | town | 13.4288 | 2.9939 |
+| Zama | town | 14.3279 | 2.8261 |
+| Zangarata | town | 14.7961 | 5.6603 |
 
 Every settlement this country has — down to the hamlets and the neighbourhoods — is in `cities/`, one row per place, the same `[id, lat, lon, name, kind]` shape as `places/`.
