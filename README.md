@@ -4,8 +4,9 @@ The named places and the cities of **Niger** (NE), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 29,330 places in 3 part(s) of this repository
-- 21,062 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 29,407 places in 3 part(s) of this repository
+- 21,090 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 229 transport stops and 0 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **52 cities**, **138 towns** and 20,872 smaller settlements, 21,062 rows in all:
+The cities and towns this repository names — **52 cities**, **138 towns** and 20,900 smaller settlements, 21,090 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -58,7 +59,7 @@ The cities and towns this repository names — **52 cities**, **138 towns** and 
 | Maïné-Soroa | city | 13.2152 | 12.0281 |
 | Mirriah | city | 13.7145 | 9.1586 |
 | Niamey | city | 13.5248 | 2.1098 |
-| N’Guigmi | city | 14.2533 | 13.1136 |
+| N’Guigmi | city | 14.2533 | 13.1135 |
 | Ouallam | city | 14.3158 | 2.0848 |
 | Say | city | 13.1025 | 2.3626 |
 | Tahoua | city | 14.8899 | 5.2622 |

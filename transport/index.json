@@ -1,0 +1,30 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "NE",
+  "name": "Niger"
+ },
+ "at": "2026-12-23T08:39:54Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 229,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 229,
+   "bytes": 20028,
+   "south": 11.8888,
+   "north": 21.9562
+  }
+ ],
+ "bytes": 20028,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 0,
+  "parts": [],
+  "bytes": 0,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
